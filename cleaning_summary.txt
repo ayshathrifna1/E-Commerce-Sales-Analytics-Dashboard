@@ -1,0 +1,7 @@
+Initial shape: 5225 rows, 12 columns
+Duplicates removed: 28
+Customer Name nulls resolved: 11 (Remaining: 4)
+Quantity nulls imputed: 10
+Profit nulls imputed: 12
+Bulk order outliers flagged: 5
+Final shape: 5197 rows, 18 columns
